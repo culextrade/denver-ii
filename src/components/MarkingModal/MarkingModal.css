@@ -1,0 +1,188 @@
+.marking-modal {
+    max-width: 420px;
+}
+
+.marking-modal .modal-header {
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: var(--spacing-md);
+}
+
+.milestone-info {
+    margin-bottom: var(--spacing-lg);
+}
+
+.milestone-info h3 {
+    font-size: var(--font-size-lg);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-xs);
+}
+
+.milestone-info p {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+.milestone-percentiles {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
+    padding: var(--spacing-sm);
+    background: var(--color-bg);
+    border-radius: var(--radius-md);
+}
+
+.percentile-item {
+    text-align: center;
+    flex: 1;
+}
+
+.percentile-label {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+}
+
+.percentile-value {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.marking-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+}
+
+.marking-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-md);
+    background: var(--color-bg);
+    border: 2px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.marking-option:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-2px);
+}
+
+.marking-option.selected {
+    border-color: var(--color-primary);
+    background: rgba(99, 102, 241, 0.1);
+}
+
+.marking-option.pass:hover,
+.marking-option.pass.selected {
+    border-color: var(--color-pass);
+    background: rgba(34, 197, 94, 0.1);
+}
+
+.marking-option.fail:hover,
+.marking-option.fail.selected {
+    border-color: var(--color-fail);
+    background: rgba(239, 68, 68, 0.1);
+}
+
+.marking-option.no_opportunity:hover,
+.marking-option.no_opportunity.selected {
+    border-color: var(--color-no-opportunity);
+    background: rgba(156, 163, 175, 0.1);
+}
+
+.marking-option.refusal:hover,
+.marking-option.refusal.selected {
+    border-color: var(--color-refusal);
+    background: rgba(139, 92, 246, 0.1);
+}
+
+.option-icon {
+    font-size: 24px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.marking-option.pass .option-icon {
+    background: rgba(34, 197, 94, 0.2);
+    color: var(--color-pass);
+}
+
+.marking-option.fail .option-icon {
+    background: rgba(239, 68, 68, 0.2);
+    color: var(--color-fail);
+}
+
+.marking-option.no_opportunity .option-icon {
+    background: rgba(156, 163, 175, 0.2);
+    color: var(--color-no-opportunity);
+}
+
+.marking-option.refusal .option-icon {
+    background: rgba(139, 92, 246, 0.2);
+    color: var(--color-refusal);
+}
+
+.option-label {
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--color-text);
+}
+
+.option-key {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    padding: 2px 6px;
+    background: var(--color-bg-tertiary);
+    border-radius: 3px;
+    font-family: monospace;
+}
+
+.modal-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    justify-content: flex-end;
+}
+
+.notes-section {
+    margin-bottom: var(--spacing-lg);
+}
+
+.notes-section textarea {
+    width: 100%;
+    min-height: 80px;
+    resize: vertical;
+}
+
+.age-interpretation {
+    margin-top: var(--spacing-md);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+}
+
+.age-interpretation.in-range {
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid var(--color-pass);
+    color: var(--color-pass);
+}
+
+.age-interpretation.past-range {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid var(--color-fail);
+    color: var(--color-fail);
+}
+
+.age-interpretation.before-range {
+    background: rgba(156, 163, 175, 0.1);
+    border: 1px solid var(--color-no-opportunity);
+    color: var(--color-text-secondary);
+}
